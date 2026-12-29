@@ -1977,6 +1977,151 @@ button:not(.sideitem):not(.ref-pairs button):not(.ref-trade-btn){
 
 .terms-notice{margin-top:8px;padding:9px 11px;border:1px solid #8a5a24;border-radius:10px;background:#3a260d;color:#ffd98a;font-size:12px;line-height:1.4;display:block}.terms-notice[hidden]{display:none}.terms-row.terms-error{border:1px solid #8a3a45;background:#3a1119;border-radius:10px;padding:8px}.terms-row.terms-error label{color:#ffd5da!important}.terms-row.terms-error input{outline:2px solid #ff6675;outline-offset:1px}
 </style>
+
+<style id="forexpro-universal-responsive-v1">
+/* ForexPro — sistema responsivo universal. Camada final de layout; preserva conteúdo e funcionalidades. */
+:root{
+  --fp-gutter:clamp(10px,2.2vw,28px);
+  --fp-gap:clamp(8px,1.5vw,16px);
+}
+html{width:100%;max-width:100%;overflow-x:hidden}
+body{width:100%;max-width:100%;min-width:0;overflow-x:hidden}
+#app,#app *{min-width:0}
+#app{width:100%;max-width:100%;min-height:100vh;overflow-x:clip}
+#app .layout{grid-template-columns:minmax(0,226px) minmax(0,1fr)}
+#app main{width:100%;max-width:none;min-width:0;margin:0;padding:var(--fp-gutter)}
+#app .page,#app .card,#app .panel,#app .ref-card,
+#app .reference-dashboard,#app .admin-pro-shell{min-width:0;max-width:100%}
+#app .reference-dashboard{width:100%;max-width:1220px;margin-inline:auto;padding-inline:clamp(2px,1vw,12px)}
+#app .reference-dashboard .ref-kpis{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:clamp(4px,1.2vw,14px)!important;
+  width:100%;min-width:0;
+}
+#app.user-mode .reference-dashboard .ref-kpis .ref-kpi{
+  grid-column:auto!important;grid-row:auto!important;
+  width:100%;min-width:0;max-width:100%;
+  padding:clamp(5px,1.15vw,16px)!important;
+  overflow:hidden;
+}
+#app.user-mode .reference-dashboard .ref-kpi-head{
+  display:flex;align-items:center;gap:clamp(3px,.7vw,9px);
+  flex-wrap:wrap;font-size:clamp(8px,1.35vw,13px)!important;
+}
+#app.user-mode .reference-dashboard .ref-kpi-icon{
+  flex:0 0 auto;width:clamp(18px,3vw,34px);height:clamp(18px,3vw,34px);
+}
+#app.user-mode .reference-dashboard .ref-kpi-value{
+  max-width:100%;margin-left:0!important;
+  font-size:clamp(10px,2.45vw,25px)!important;
+  line-height:1.2!important;overflow-wrap:anywhere;word-break:normal;
+  letter-spacing:clamp(-.4px,0vw,0px)!important;
+}
+#app.user-mode .reference-dashboard .ref-kpi-change{
+  margin-left:0!important;font-size:clamp(8px,1.15vw,12px)!important;
+  overflow-wrap:anywhere;
+}
+#app .ref-card-head,#app .ref-head,#app .head,
+#app .toolbar,#app .formgrid,#app .two,
+#app .grid,#app .grid3,#app .quick-grid,
+#app .admin-kpis,#app .admin-topbar{min-width:0;max-width:100%}
+#app .two{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+#app .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+#app .grid3{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+#app input,#app select,#app textarea{width:100%;max-width:100%;min-width:0}
+#app button{max-width:100%;overflow-wrap:anywhere}
+#app img,#app svg,#app canvas,#app video{max-width:100%}
+#app .table-wrap,#app .ref-table-wrap,#app .admin-table-wrap{
+  width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;
+  -webkit-overflow-scrolling:touch;
+}
+#app table{max-width:100%}
+#app .modalbox,#app .modal-card,#app .modal-content{
+  max-width:calc(100vw - 24px);
+  max-height:calc(100dvh - 24px);overflow:auto;
+}
+#app .pro-layout{grid-template-columns:minmax(0,1fr) minmax(170px,190px)}
+#app .pro-chart-box,#app .forex-chart-wrap,#app .ref-market-chart{min-width:0;max-width:100%}
+@media(max-width:900px){
+  #app.user-mode .layout{
+    display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+    min-height:0!important;width:100%!important;
+  }
+  #app.user-mode aside{
+    position:relative!important;top:auto!important;left:auto!important;
+    width:100%!important;min-width:0!important;max-width:100%!important;
+    height:auto!important;min-height:0!important;overflow:visible!important;
+    padding:8px var(--fp-gutter)!important;border-right:0!important;
+    border-bottom:1px solid rgba(125,166,205,.14)!important;
+  }
+  #app.user-mode aside .sidefoot{display:none!important}
+  #app.user-mode #unav{
+    display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;
+    align-items:stretch;gap:7px!important;width:100%!important;
+    padding:2px 0 7px!important;margin:0!important;
+    overflow-x:auto!important;overflow-y:hidden!important;
+    overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;
+    scrollbar-width:thin;
+  }
+  #app.user-mode #unav .nav-section{display:none!important}
+  #app.user-mode #unav button{
+    display:flex!important;flex:0 0 auto!important;
+    width:auto!important;min-width:104px!important;max-width:none!important;
+    min-height:42px!important;height:42px!important;
+    align-items:center!important;justify-content:center!important;
+    gap:7px!important;padding:0 12px!important;
+    margin:0!important;font-size:clamp(11px,1.6vw,14px)!important;
+    white-space:nowrap!important;
+  }
+  #app.user-mode main{padding:clamp(10px,2vw,18px)!important}
+  #app.user-mode .reference-dashboard{padding-top:clamp(12px,2vw,22px)!important}
+  #app.admin-mode .admin-pro-shell{width:100%;max-width:100%;padding-inline:var(--fp-gutter)}
+  #app .pro-layout{grid-template-columns:minmax(0,1fr)}
+  #app .pro-side{min-width:0}
+}
+@media(max-width:600px){
+  :root{--fp-gutter:10px;--fp-gap:8px}
+  #app main{padding:10px!important}
+  #app .head,#app .ref-head,#app .ref-card-head{
+    flex-wrap:wrap;gap:10px!important;
+  }
+  #app .two{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
+  #app .toolbar{flex-wrap:wrap;gap:8px}
+  #app .toolbar>*{min-width:0;max-width:100%}
+  #app .formgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #app .admin-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #app .admin-chart,#app .admin-chart-wrap{max-width:100%;overflow:hidden}
+  #app .ref-card{padding:clamp(9px,2.4vw,15px)!important}
+  #app .ref-title h3{font-size:clamp(14px,3.5vw,18px)!important}
+  #app .ref-pill{font-size:clamp(9px,2.4vw,12px)!important}
+  #app .ref-balance-chart{max-width:100%;overflow:hidden}
+  #app .ref-xlabels{gap:2px}
+  #app .ref-xlabels span{font-size:clamp(7px,1.8vw,10px)}
+  #app .pro-side{display:block}
+}
+@media(max-width:360px){
+  :root{--fp-gutter:7px}
+  #app main{padding:7px!important}
+  #app.user-mode .reference-dashboard .ref-kpis{gap:3px!important}
+  #app.user-mode .reference-dashboard .ref-kpis .ref-kpi{padding:4px 2px!important}
+  #app.user-mode .reference-dashboard .ref-kpi-head{font-size:8px!important;gap:2px}
+  #app.user-mode .reference-dashboard .ref-kpi-value{font-size:clamp(9px,2.8vw,11px)!important}
+  #app.user-mode .reference-dashboard .ref-kpi-change{font-size:8px!important}
+  #app.user-mode #unav button{min-width:96px!important;padding-inline:9px!important}
+  #app .formgrid{grid-template-columns:minmax(0,1fr)}
+  #app .admin-kpis{grid-template-columns:minmax(0,1fr)}
+}
+@media(orientation:landscape) and (max-height:500px){
+  #app.user-mode aside{padding-block:5px!important}
+  #app.user-mode #unav button{min-height:38px!important;height:38px!important}
+  #app .modalbox,#app .modal-card,#app .modal-content{max-height:calc(100dvh - 12px)}
+}
+@media(prefers-reduced-motion:reduce){
+  #app *,#app *::before,#app *::after{scroll-behavior:auto!important}
+}
+</style>
+
 </head>
 <body>
 <div class="center" id="login">
